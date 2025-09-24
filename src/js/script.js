@@ -1,17 +1,17 @@
 // CRIANDO UM ARRAY DE OBJETO COM AS IMAGENSE INFORMAÇÕES DO BANNER
 const bannerItems =[
     {
-        imagem:"./src/assets/Game1.jpg",
+        imagem:"./src/assets/img/Game1.jpg",
         titulo:"Caçador de Bruxas",
         descricao:"Caça bruxas com varinhas"
     },
     {
-        imagem:"./src/assets/Game2.jpg",
+        imagem:"./src/assets/img/Game2.jpg",
         titulo:"Comedor de Códigos",
         descricao:"Lancha funções como café da tarde"
     },
     {
-        imagem:"./src/assets/Game3.jpg",
+        imagem:"./src/assets/img/Game3.jpg",
         titulo:"Coach City- Treino para vida",
         descricao:"Com grandes códigos vem grandes projetos."
     }

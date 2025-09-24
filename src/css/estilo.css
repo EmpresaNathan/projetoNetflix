@@ -1,44 +1,52 @@
- *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
- }
- body{
-    background: #000;
+/*  RESET BÁSICO */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
     font-family: Arial, Helvetica, sans-serif;
     color: #fff;
- }
- .logo{
+}
+
+.logo {
     width: 100px;
     height: 70px;
- }
- .logo:hover{
-   transform: scale(130%);
- }
- .cabecalho{
-    background: #000;
+}
+
+.cabecalho {
+    background: black;
     padding: 20px;
- }
- .cabecalho-nav{
+}
+
+.cabeçalho:hover {
+    cursor: pointer;
+    color: #000;
+}
+
+.cabecalho-nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
- }
- .cabecalho-menu{
+}
+
+.cabecalho-menu {
     list-style: none;
     display: flex;
- }
- .cabecalho-menu li{
+}
+
+.cabecalho-menu li {
     margin-left: 20px;
- }
-.cabecalho-menu a{
-    color:#fff;
+}
+
+.cabecalho-menu a {
+    color: white;
     text-decoration: none;
 }
-.cabecalho-menu a:hover{
-   color: #e50914;
-}
-.banner{
+
+.banner {
     background-image: url(../assets/Game6.jpg);
     background-size: cover;
     height: 500px;
@@ -48,96 +56,371 @@
     align-items: center;
     position: relative;
 }
-/* PSEUDO ELEMENTO REALIZA UMA ACÇÃO ANTES OU DEPOIS */
-.banner::before{
-   content: "";
-   position: absolute;
-   top: 0;
-   left: 0;
-   width: 100%;
-   height: 100%;
-   background: rgba(0,0,0,0.5);
-   z-index: 1;  /*garante que não sofra sobreposião da imagem */
+
+/* PSEUDO ELEMENTO QUE REALIZA UMA AÇÃO ANTES OU DEPOIS */
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
 }
 
-.banner-conteudo{
-
-   width: 600px;
-   position: relative;
-   z-index:2;
+.banner-conteudo {
+    width: 600px;
+    position: relative;
+    z-index: 2;
 }
 
-.banner-titulo{
-   font-size: 3em;
-   margin-bottom: 20px;
-}
-.banner-descricao{
-   font-size: 1.2em;
-   margin-bottom:30px;
+.banner-titulo {
+    font-size: 3rem;
+    margin-bottom: 20px;
+
 }
 
-.banner-assistir{
-   background: #e50914;
-   padding: 10px 30px;
-   border-radius: 20px;
-   color: #fff;
-   border: none;
-   margin: 0 10px;
-}
-.banner-assistir:hover{
-   box-shadow: 5px 5px 8px #000;
-   transition: 0.5s;
-   /* transform: translateX(5px); */
-   /* transform: rotate(300deg); */
-   transform: scale(110%);
-}
-.sessao-filmes{
-   padding: 20px;
-}
-.filme-titulo{
-   font-size: 2em;
-   margin-bottom: 20px;   
+.banner-descricao {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
 }
 
-.carrossel{
-   position: relative;
-   overflow: hidden;
-}
-.carrossel img{
-   width: 100%;
-   height: auto;
-   display: block;
-   border-radius: 10px;
-   box-shadow: 5px 5px 8px rgba(0,0,0,0.3);
+.banner-assistir {
+    background: #e50914;
+    padding: 10px 30px;
+    border-radius: 20px;
+    color: #fff;
+    border: none;
+    margin: 0 10px;
 }
 
-
-.carrossel-lista{
-   display: flex;
-   transition: transform 0.5s ease-in-out;
-}
-.carrossel-item{
-   width: 200px;
-   padding: 10px;
+.banner-assistir:hover {
+    box-shadow: 5px 5px 8px black;
+    transition: 0.5s;
+    transform: scale(110%);
+    cursor: pointer;
 }
 
-.btn-carrossel{
-   position: absolute;
-   top: 50%;
-   transition: translateY(-50%);
-   border: none;
-   background: rgba(0,0,0,0.5);
-   padding: 10px;
-   cursor: pointer;
+.sessao-filmes {
+    padding: 20px;
 }
-.btn-anterior{
-   left: 0;
+
+.filme-titulo {
+    font-size: 2rem;
+    margin-bottom: 20px;
 }
-.btn-proximo{
-   right: 0;
+
+.carrossel {
+    position: relative;
+    overflow: hidden;
 }
-footer{
-   background-color: #000;
-   padding: 20px;
-   text-align: center;
+
+.carrossel img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.3);
+}
+
+.carrossel-lista {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+
+}
+
+.carrossel-item {
+    width: 200px;
+    padding: 10px;
+}
+
+.btn-carrossel {
+    position: absolute;
+    top: 50%;
+    transition: translateY(-50%);
+    border: none;
+    background: rgba(0, 0, 0, 0.5);
+    color: yellow;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.btn-anterior {
+    left: 0;
+}
+
+.btn-proximo {
+    right: 0;
+}
+
+footer {
+    background: #000;
+    padding: 20px;
+    text-align: center;
+}
+
+/* perfis */
+header {
+    width: 100%;
+    height: 70px;
+    background: #1A1D1F;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    /* Adicionado para controlar o espaçamento */
+}
+
+#logo {
+    width: 100px;
+    height: 50px;
+    border-radius: 20px;
+}
+
+.btn {
+    width: 100px;
+    height: 40px;
+    font-weight: bold;
+    border-radius: 20px;
+    background: #F2A341;
+    color: #000;
+    border: none;
+    cursor: pointer;
+}
+
+/* Seção de Perfis */
+#perfil {
+    width: 100%;
+    min-height: 555px;
+    /* Usado min-height para flexibilidade */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    padding: 20px 0;
+    /* Adicionado para dar um respiro */
+}
+
+.perfis-container {
+    width: 90%;
+    max-width: 900px;
+    /* Definido um máximo para evitar quebra em telas muito grandes */
+    display: flex;
+    flex-wrap: wrap;
+    /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center;
+    /* Centraliza os itens */
+    gap: 20px;
+    /* Espaço entre os cards */
+}
+
+.perfil-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.perfil-card h3 {
+    color: #fff;
+    font-size: 20px;
+    margin-top: 10px;
+    /* Espaço entre a imagem e o nome */
+}
+
+.perfil-img {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #fff;
+    border-radius: 100%;
+    object-fit: cover;
+    /* Recorta a imagem para preencher o contêiner sem distorcê-la */
+}
+
+.perfil-img-link {
+    display: block;
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+/* Conteúdo */
+/* ## Seções de Conteúdo */
+#titulo {
+    background: #1A1D1F;
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    /* Compensa a altura do cabeçalho fixo */
+}
+
+#titulo img {
+    width: 400px;
+    height: 300px;
+    margin-top: -45px;
+}
+
+#historia {
+    width: 100%;
+    min-height: 600px;
+    /* Use min-height para seções com conteúdo
+variável */
+    background: #808080;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 0;
+    /* Adiciona espaçamento interno */
+}
+
+#texto-historia {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#texto-historia h1 {
+    color: rgb(37, 37, 116);
+    font-size: 40px;
+    margin-bottom: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#texto-historia p {
+    font-size: 17px;
+    color: #1A1D1F;
+    /* Texto escuro para contraste */
+}
+
+#imagens-historia {
+    width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.historia-personagem {
+    width: 100%;
+    min-height: 555px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background: #1A1D1F;
+    padding: 20px 0;
+}
+
+.historia-personagem p {
+    color: #fff;
+    font-size: 17px;
+    text-align: center;
+}
+
+.historia-personagem h1 {
+    color: rgb(37, 37, 116);
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.historia-personagem h3 {
+    color: #4C8755;
+    margin-top: 20px;
+    font-family: Verdana, Tahoma, sans-serif;
+    text-align: center;
+}
+
+.historia-personagem img {
+    width: 230px;
+    height: 290px;
+}
+
+.imagem-personagem1,
+.imagem-personagem2 {
+    width: 230px;
+    height: 290px;
+    border: 2px solid #ccc;
+    /* Ajuste a cor da borda */
+}
+
+.texto-personagem {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#melhores-momentos {
+    width: 100%;
+    background: #1A1D1F;
+    display: flex;
+    flex-direction: column;
+    /* Altera para coluna para o título ficar
+acima dos vídeos */
+    align-items: center;
+    padding: 40px 0;
+}
+
+#melhores-momentos h1 {
+    color: rgb(197, 6, 6);
+    font-size: 32px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 30px;
+    /* Espaçamento após o título */
+}
+
+.videos-momentos-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.videos-momentos {
+    width: 300px;
+    height: 200px;
+    margin: 10px;
+}
+
+.videos-momentos video {
+    width: 100%;
+    height: 100%;
+}
+
+#episodio-completo {
+    width: 100%;
+    height: 150px;
+    background: #143440;
+    /* Cor de fundo para a seção */
+    display: grid;
+    place-items: center;
+}
+
+#episodio-completo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    border: 2px solid #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+#episodio-completo a:hover {
+    color: yellowgreen;
+    background: #fff;
+    border-color: yellowgreen;
+    text-decoration: none;
 }
